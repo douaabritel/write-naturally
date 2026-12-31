@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Naturally"
+  short_description: "Edit formulaic prose while keeping your voice and facts"
+  default_prompt: "Use $write-naturally to make this draft sound like me without changing any facts."
